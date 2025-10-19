@@ -1,2 +1,3 @@
-# fraud-detection-mlops
-Projet MLOps pour la détection de fraude
+# Fraud Detection MLOps Project
+## Description
+Projet de détection de fraude utilisant des techniques MLOps
